@@ -1,0 +1,14 @@
+.display {
+  z-index: 1;
+  height: 90vh;
+  width: 90vw;
+  background: #111;              /* dark screen look */
+  border-radius: 2rem;           /* rounded like a TV */
+  box-shadow: 0 0 30px rgba(0,0,0,0.6), 
+              inset 0 0 10px rgba(255,255,255,0.1); /* outer + inner glow */
+  border: 6px solid #333;        /* TV frame */
+  display: flex;                 /* so you can center content inside */
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;              /* cut off content spilling out */
+}
